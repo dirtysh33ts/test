@@ -1,6 +1,6 @@
 <br>
 </p> </div> <table> <table align="center"> <tr></tr> <td> <div align="center"> <img src="https://cdn.phototourl.com/anon/2026-12-31-02e6e350-8a3d-4b18-ad33-9c16d61e0efc.gif"  align="left" width="23%"> <p align="center"> <img src="https://cdn.phototourl.com/anon/2026-12-31-63fea96f-d90d-42a5-9658-1b36030f2ca6.gif"  align="right" width="23%"> <p align="center"> <br> <p align="center"> <br> <p align="center"> ${\textsf{\color{#e3a69f}ـــــــــﮩ٨ـ}}$ <br> ${\textsf{\color{#ba5959}C+H always ! }}$ ${\textsf{\color{#e3a69f}✙ 𐂯 ✙}}$ ${\textsf{\color{#851126} multifandom!!}}$ ${\textsf{\color{#e3a69f}✙ 𐂯 ✙}}$ ${\textsf{\color{#851126}Oc x Canon}}$ ${\textsf{\color{#455955}✂✂}}$ ${\textsf{\color{#ba5959} Artist and Writer !}}$ ${\textsf{\color{#455955}✂✂}}$ <div align="center"> ${\textsf{\color{#851126} 𓏲ּꪆ More info about me below !! 𓏲ּꪆ }}$ <div align="center"> ${\textsf{\color{#e3a69f}ـــــــــﮩ٨ـ}}$ 
-<p align="center">  </td> </tr> </table>
+<p align="center"> ${\textsf{\color{#D39289}ATABOOK! ⛨ ☂︎}}$ </summary> <a href="https://vegazzombie.atabook.org/"> Click here! ${\textsf{\color{#A5A697}CARRD! ⛨ ☂︎}}$ </summary> <a href="https://cutiesugar.carrd.co/"> Click here! ${\textsf{\color{#D39289}STRAWPAGE! ⛨ ☂︎}}$ </summary> <a href="https://zombieslovebrains.straw.page/"> Click here! </td> </tr> </table>
 
 
 </td> </tr> </table> <p align="center">
