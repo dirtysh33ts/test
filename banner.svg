@@ -1,0 +1,28 @@
+<svg width="820" height="260" viewBox="0 0 820 260" xmlns="http://w3.org">
+  <style>
+    .bg { fill: #181c20; stroke: #2b3036; stroke-width: 1.5; }
+    .text { fill: #e2e2e2; font-family: Georgia, "Times New Roman", serif; font-size: 15px; text-anchor: middle; }
+    .red { fill: #c94a4a; }
+    .muted { fill: #7c8288; font-size: 13px; }
+  </style>
+
+  <!-- Outer Dark Box -->
+  <rect x="1" y="1" width="818" height="258" class="bg" />
+
+  <!-- Top Divider -->
+  <text x="410" y="52" class="muted" text-anchor="middle">─── ⋆⋅☆⋅⋆ ───</text>
+
+  <!-- Main Bio Line 1 -->
+  <text x="410" y="82" class="text">
+    <tspan class="muted">୨ৎ </tspan>Oc x Canon <tspan class="red">+ ⋈ + </tspan>multifandom!! <tspan class="red">+ ⋈ + </tspan>C+H always!
+  </text>
+
+  <!-- Main Bio Line 2 -->
+  <text x="410" y="108" class="text">
+    <tspan class="muted">୨ৎ </tspan>Artist and Writer!
+  </text>
+
+  <!-- Sub Note & Bottom Divider -->
+  <text x="410" y="148" class="text">୧୨ More info about me below !! ୧୨</text>
+  <text x="410" y="172" class="muted" text-anchor="middle">─── ⋆⋅☆⋅⋆ ───</text>
+</svg>
