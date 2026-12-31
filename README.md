@@ -1,53 +1,8 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&size=15&pause=1000&color=C94A4A&center=true&multiline=true&repeat=false&width=435&lines=%E0%AD%A8%E0%A7%8E+Oc+x+Canon+%2B+%E2%8B%88+%2B+wisper+to+int!!+%2B+%E2%8B%88+%2B+C%2BH+always!;How+vexingly+quick+daft+zebras+jump)](https://git.io/typing-svg)
-      <br>
-      <img src="badge1.gif" height="31" alt="Badge 1" />
-      <img src="badge2.gif" height="31" alt="Badge 2" />
-    </td>
-    <td align="center" width="180">
-      <img src="right-icon.png" width="160" alt="Right Art" />
-    </td>
-  </tr>
-</table>
-
 <br>
+</p> </div> <table> <table align="center"> <tr></tr> <td> <div align="center"> <img src="https://i.postimg.cc/Z5kpKNN1/output-onlinegiftools5-ezgif-com-optimize-(1).gif"  align="left" width="23%"> <p align="center"> <img src="https://i.postimg.cc/Z5kpKNN1/output-onlinegiftools5-ezgif-com-optimize-(1).gif"  align="right" width="23%"> <p align="center"> <br> <p align="center"> <br> <p align="center"> ${\textsf{\color{#EDC6B4}ـــــــــﮩ٨ـ}}$ <br> ${\textsf{\color{#D39289}C+H always ! }}$ ${\textsf{\color{#EDC6B4}✙ 𐂯 ✙}}$ ${\textsf{\color{#A5A697} multifandom!!}}$ ${\textsf{\color{#EDC6B4}✙ 𐂯 ✙}}$ ${\textsf{\color{#A5A697}Oc x Canon}}$ ${\textsf{\color{#455955}✂✂}}$ ${\textsf{\color{#D39289} Artist and Writer !}}$ ${\textsf{\color{#455955}✂✂}}$ <div align="center"> ${\textsf{\color{#A5A697} 𓏲ּꪆ More info about me below !! 𓏲ּꪆ }}$ <div align="center"> ${\textsf{\color{#EDC6B4}ـــــــــﮩ٨ـ}}$ 
+<p align="center"> <img src="https://i.postimg.cc/xCJq8GzK/ezgif-com-crop-(1).gif" width="130"/>  <img src="https://i.postimg.cc/7YTrfsbr/ezgif-com-crop-(2).gif" width="100"/> </td> </tr> </table>
 
-<details>
-  <summary>
-    <img src="https://shields.io" alt="ATABOOK!" />
-  </summary>
-  <br>
-  <a href="https://atabook.org">Sign my guestbook here!</a>
-</details>
 
-<br>
+</td> </tr> </table> <p align="center">
 
-<details>
-  <summary>
-    <img src="https://shields.io" alt="CARRD!" />
-  </summary>
-  <br>
-  <a href="https://carrd.co">Visit my main Carrd!</a>
-</details>
-
-<br>
-
-<details>
-  <summary>
-    <img src="https://shields.io" alt="STRAWPAGE!" />
-  </summary>
-  <br>
-  <a href="https://straw.page">Send me doodles!</a>
-</details>
-
-<br>
-
-<details>
-  <summary>
-    <img src="https://shields.io" alt="Resident Evil Buttons" />
-  </summary>
-  <br>
-  <img src="badge1.gif" height="31" alt="Custom Button 1" />
-  <img src="badge2.gif" height="31" alt="Custom Button 2" />
-</details>
-
-</div>
+<br> </details> <details align="center"> <summary>ㅤ ${\textsf{\color{#D39289}ATABOOK! ⛨ ☂︎}}$ </summary> <a href="https://vegazzombie.atabook.org/"> Click here! ੯•﹅ ੭ </details> <details align="center"> <summary>ㅤ ${\textsf{\color{#A5A697}CARRD! ⛨ ☂︎}}$ </summary> <a href="https://cutiesugar.carrd.co/"> Click here! ੯•﹅ ੭ </details> </details> <details align="center"> <summary>ㅤ ${\textsf{\color{#D39289}STRAWPAGE! ⛨ ☂︎}}$ </summary> <a href="https://zombieslovebrains.straw.page/"> Click here! ੯•﹅ ੭ </details> </details> <details align="center"> <summary>ㅤ ${\textsf{\color{#A5A697} ⚚ Resident Evil Buttons I made! ⚚}}$ </summary> <p align="center"> <img src="https://i.postimg.cc/xCJq8GzK/ezgif-com-crop-(1).gif" width="140"/> <img src="https://i.postimg.cc/QxsxZZfG/rpdcertified-ezgif-com-crop.gif" width="130"/> <img src="https://camo.githubusercontent.com/dffab8ebae36d58614b51c40628530f523087cd51329b2c9d01e6439a0f1bf0e/68747470733a2f2f692e706f7374696d672e63632f37595472667362722f657a6769662d636f6d2d63726f702d2832292e676966" width="130"/> <img src="https://i.postimg.cc/mDy26T0r/bryanjob-ezgif-com-crop.gif" width="130"/> <img src="https://i.postimg.cc/hv6czNV0/residentevil-ezgif-com-crop.gif" width="130"/> <p align="center"> ${\textsf{\color{#D39289} Free to use! Recolors allowed :D }}$ </summary> </details> </div> <table> <table align="center">
